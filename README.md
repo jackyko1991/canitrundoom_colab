@@ -5,7 +5,7 @@
 
 **Yes, Google Colab runs Doom.** You can play it in a notebook cell with your keyboard.
 
-![Doom running in a Google Colab notebook](media/colab_screenshot.png)
+![Doom running in a Google Colab notebook](media/colab_play.png)
 
 The engine runs **on the Colab virtual machine**, headless. It isn't a WebAssembly port running in your browser.
 Frames are rendered in the cloud and streamed into the notebook, and your key presses are sent back.
