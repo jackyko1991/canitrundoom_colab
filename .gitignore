@@ -1,0 +1,8 @@
+.pixi/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+media/*.mp4
+_vizdoom*
+*.ini
+doom_colab.gif

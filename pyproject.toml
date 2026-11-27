@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+timeout = 180
+markers = ["slow: executes the notebook (a few seconds)"]
