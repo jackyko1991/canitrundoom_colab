@@ -5,7 +5,7 @@
 
 **Yes, Google Colab runs Doom.** You can play it in a notebook cell with your keyboard.
 
-![Doom running on a Colab VM](media/demo.gif)
+![Doom running in a Google Colab notebook](media/colab_screenshot.png)
 
 The engine runs **on the Colab virtual machine**, headless. It isn't a WebAssembly port running in your browser.
 Frames are rendered in the cloud and streamed into the notebook, and your key presses are sent back.
@@ -28,7 +28,7 @@ Frames are rendered in the cloud and streamed into the notebook, and your key pr
 | Record a clip | `R` (save it with cell 6) |
 | Pause | `Esc` |
 
-Expect about 10–20 fps depending on your network distance to the Colab VM. There's no sound.
+Frame rate depends on the round trip between your browser and the Colab VM: about 6 fps at a 211 ms round trip in our test, more on a closer connection. Game speed adapts to stay close to real time. There's no sound.
 
 ## How it works
 

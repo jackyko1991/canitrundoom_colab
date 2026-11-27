@@ -120,7 +120,7 @@ You can also load your own `DOOM1.WAD`/`DOOM2.WAD` (see the last cell).
 ### How to play
 1. **Runtime → Run all** (the free CPU runtime is fine; a GPU isn't needed).
 2. Scroll to **Play!** and click the screen.
-3. Expect about 10–20 fps, depending on your connection to Colab. There's no sound.
+3. Frame rate depends on your round trip to the Colab VM (about 6 fps at 200 ms; more on a closer connection). There's no sound.
 """)
 
 md("## 1. Install the engine")
